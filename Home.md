@@ -1,0 +1,1 @@
+Modelo de negócio para venda de jogos online.
