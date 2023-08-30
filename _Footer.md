@@ -10,4 +10,9 @@
 ## Processo de consultoria.
 ![image](https://github.com/GianlucaTrivellato/Modelo-De-Negocio/assets/66089052/ebcd0ca8-aed6-4cd8-ba2c-a32c24e6cc98)
 
+# Processe de Cadastro de um jogo:
+## A distribuidora ou desenvolvedor deseja cadastrar seu jogo na loja.
+![image](https://github.com/GianlucaTrivellato/Modelo-De-Negocio/assets/66089052/1f9a2f0b-8122-4148-8779-400786ebe982)
+
+
 
