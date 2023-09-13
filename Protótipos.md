@@ -8,4 +8,6 @@ Protótipo do processo de compra de um jogo:
 ![image](https://github.com/GianlucaTrivellato/Modelo-De-Negocio/assets/66089052/10afae65-3f4f-4274-a161-06e8e71294d1)
 -Tela de pagamento
 ![image](https://github.com/GianlucaTrivellato/Modelo-De-Negocio/assets/66089052/68492dbb-6f02-48af-8a64-f441d51df836)
+-Tela de cadastro do jogo
+![image](https://github.com/GianlucaTrivellato/Modelo-De-Negocio/assets/143034525/a56fef07-a6ad-41bb-99dd-21b73da1ca27)
 
