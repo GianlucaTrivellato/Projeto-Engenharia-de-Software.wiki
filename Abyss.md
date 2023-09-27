@@ -1,1 +1,0 @@
-https://github.com/GianlucaTrivellato/Modelo-De-Negocio/wiki/Processos
