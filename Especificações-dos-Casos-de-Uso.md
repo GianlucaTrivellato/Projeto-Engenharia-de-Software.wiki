@@ -11,7 +11,7 @@
 ![image](https://github.com/GianlucaTrivellato/Projeto-Engenharia-de-Software/assets/105602978/2830d58c-0d17-4ca5-963e-2502a39ca916)
 
 ## Especificação UC-05
-![image](https://github.com/GianlucaTrivellato/Projeto-Engenharia-de-Software/assets/105602978/04531676-2614-42ac-9cc7-6edcb1849eca)
+![image](https://github.com/GianlucaTrivellato/Projeto-Engenharia-de-Software/assets/105602978/500f19da-fe63-4099-ae6c-ca94b64115bf)
 
 ## Especificação UC-06
 ![image](https://github.com/GianlucaTrivellato/Projeto-Engenharia-de-Software/assets/66089052/644d43b4-c04e-498d-95d4-694d0b3d69d5)
