@@ -1,3 +1,12 @@
+## Especificação UC-01
+![image](https://github.com/GianlucaTrivellato/Projeto-Engenharia-de-Software/assets/143034525/e5502f21-3eef-436a-a4f8-3d57fb343305)
+
+## Especificação UC-02
+![image](https://github.com/GianlucaTrivellato/Projeto-Engenharia-de-Software/assets/143034525/88c82067-0038-4658-932e-ba72a34301ac)
+
+## Especificação UC-03
+![image](https://github.com/GianlucaTrivellato/Projeto-Engenharia-de-Software/assets/143034525/3c85adf4-feb7-4024-aa00-577caa8f13c5)
+
 ## Especificação UC-06
 ![image](https://github.com/GianlucaTrivellato/Projeto-Engenharia-de-Software/assets/66089052/644d43b4-c04e-498d-95d4-694d0b3d69d5)
 
