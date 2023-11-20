@@ -2,6 +2,8 @@ Protótipo do processo de compra de um jogo:
 
 -Tela de cadastro de cliente
 ![Untitled](https://github.com/GianlucaTrivellato/Modelo-De-Negocio/assets/105602978/dfbd9c8f-c0cd-4bdc-bbb0-0403a107711e)
+-Tela de Login do cliente
+![image](https://github.com/GianlucaTrivellato/Projeto-Engenharia-de-Software/assets/143034525/85979136-ece1-4ebd-bf39-a5d8e6269b3c)
 -Tela de cadastro do jogo
 ![image](https://github.com/GianlucaTrivellato/Modelo-De-Negocio/assets/143034525/6b811550-d039-47c0-b3a2-0f0bb9987b23)
 -Tela de consultoria
